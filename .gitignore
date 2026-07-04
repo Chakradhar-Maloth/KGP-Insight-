@@ -92,3 +92,15 @@ data/*.zip
 # --- Local Project Specs & Logs ---
 architecture.md
 chat.md
+
+# --- Testing & Python Caches ---
+.pytest_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+
+# --- Package Manager Logs ---
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
